@@ -10,12 +10,12 @@ edition = "2024"
 clap = { version = "4.6.7", features = ["derive"] }
 ureq = { version = "3.5.1", default-features = false, features = ["json", "rustls"] }
 memchr = "2.8.3"
-notify = "8.2.1"
+notify = "9.0.0"
 serde = { version = "1.0.229", features = ["derive"] }
 serde_json = "1.0"
 steamlocate = "2.1.1"
 dirs = "7.0.0"
-walkdir = "2.5.0"
+walkdir = "3.1.1"
 tracing = "0.1.44"
 tracing-appender = "0.2.5"
 tracing-subscriber = { version = "0.3.23", features = ["env-filter"] }
@@ -54,7 +54,7 @@ rustix = { version = "1", features = ["process"] }
 winreg = "0.56.0"
 windows-dpapi = "0.2.0"
 mslnk = "0.1.8"
-windows-sys = { version = "0.61", features = [
+windows-sys = { version = "0.101", features = [
     "Win32_System_Console",
     "Win32_UI_WindowsAndMessaging",
     "Win32_Foundation",
